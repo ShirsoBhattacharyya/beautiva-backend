@@ -21,8 +21,8 @@
   },
   "devDependencies": {},
   "scripts": {
-    "dev": "nodemon index.js",
-    "start": "node index.js"
+    "dev": "node init && nodemon index.js",
+    "start": "node init && node index.js"
   },
   "keywords": [],
   "author": "",
